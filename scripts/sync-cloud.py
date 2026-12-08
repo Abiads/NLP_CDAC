@@ -75,7 +75,9 @@ def determine_destination(filename):
         return os.path.join(proj_guide_dir, base_name)
 
     # Detect day folder (check day-specific folder prefix first)
-    if filename.startswith("DAY 5/") or "day 5" in fname_lower or "day-05" in fname_lower or "session6" in fname_lower:
+    if filename.startswith("DAY 6/") or "day 6" in fname_lower or "day-06" in fname_lower:
+        target_day = "day-06"
+    elif filename.startswith("DAY 5/") or "day 5" in fname_lower or "day-05" in fname_lower or "session6" in fname_lower:
         target_day = "day-05"
     elif filename.startswith("DAY 4/") or "day 4" in fname_lower or "day-04" in fname_lower or "session5" in fname_lower:
         target_day = "day-04"
@@ -94,6 +96,8 @@ def determine_destination(filename):
 
     # 3. Session PDF guides (.pdf)
     if filename.endswith(".pdf"):
+        if filename.startswith("DAY 6/"):
+            return os.path.join(REPO_ROOT, "notes", "day-06", "pdfs", base_name)
         if filename.startswith("DAY 5/"):
             return os.path.join(REPO_ROOT, "notes", "day-05", "pdfs", base_name)
         if filename.startswith("DAY 4/") or "probability" in fname_lower:
@@ -106,7 +110,9 @@ def determine_destination(filename):
 
     # 4. Teacher reference python code (.py) from cloud
     if filename.endswith(".py"):
-        if filename.startswith("DAY 5/"):
+        if filename.startswith("DAY 6/"):
+            return os.path.join(REPO_ROOT, "notes", "day-06", "code", "Day 6", base_name)
+        elif filename.startswith("DAY 5/"):
             return os.path.join(REPO_ROOT, "notes", "day-05", "code", "Day 5", base_name)
         elif filename.startswith("DAY 4/"):
             return os.path.join(REPO_ROOT, "notes", "day-04", "code", "Day 4", base_name)
