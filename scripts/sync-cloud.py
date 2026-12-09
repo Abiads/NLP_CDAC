@@ -75,7 +75,9 @@ def determine_destination(filename):
         return os.path.join(proj_guide_dir, base_name)
 
     # Detect day folder (check day-specific folder prefix first)
-    if filename.startswith("DAY 6/") or "day 6" in fname_lower or "day-06" in fname_lower:
+    if filename.startswith("DAY 7/") or "day 7" in fname_lower or "day-07" in fname_lower:
+        target_day = "day-07"
+    elif filename.startswith("DAY 6/") or "day 6" in fname_lower or "day-06" in fname_lower:
         target_day = "day-06"
     elif filename.startswith("DAY 5/") or "day 5" in fname_lower or "day-05" in fname_lower or "session6" in fname_lower:
         target_day = "day-05"
@@ -96,6 +98,8 @@ def determine_destination(filename):
 
     # 3. Session PDF guides (.pdf)
     if filename.endswith(".pdf"):
+        if filename.startswith("DAY 7/"):
+            return os.path.join(REPO_ROOT, "notes", "day-07", "pdfs", base_name)
         if filename.startswith("DAY 6/"):
             return os.path.join(REPO_ROOT, "notes", "day-06", "pdfs", base_name)
         if filename.startswith("DAY 5/"):
@@ -108,9 +112,11 @@ def determine_destination(filename):
             return os.path.join(REPO_ROOT, "notes", target_day, "pdfs", base_name)
         return os.path.join(REPO_ROOT, "reference-books", base_name)
 
-    # 4. Teacher reference python code (.py) from cloud
-    if filename.endswith(".py"):
-        if filename.startswith("DAY 6/"):
+    # 4. Teacher reference python code (.py) and notebooks (.ipynb) from cloud
+    if filename.endswith(".py") or filename.endswith(".ipynb"):
+        if filename.startswith("DAY 7/"):
+            return os.path.join(REPO_ROOT, "notes", "day-07", "code", "Day 7", base_name)
+        elif filename.startswith("DAY 6/"):
             return os.path.join(REPO_ROOT, "notes", "day-06", "code", "Day 6", base_name)
         elif filename.startswith("DAY 5/"):
             return os.path.join(REPO_ROOT, "notes", "day-05", "code", "Day 5", base_name)

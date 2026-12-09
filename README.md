@@ -2,6 +2,8 @@
 
 Course materials, lecture notes, and assignments for the **Natural Language Processing & Computer Vision** module.
 
+**Faculty:** Dr. Shanmuga Priya
+
 ##  Repository Structure
 
 ```
