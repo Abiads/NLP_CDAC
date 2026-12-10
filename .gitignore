@@ -38,3 +38,7 @@ disney_processed_sample.csv
 # External Colab notebooks & experiments (keep locally, don't push)
 colab-notebooks/
 
+# Generated audio sample files
+*.wav
+*.mp3
+
