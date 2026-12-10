@@ -20,15 +20,22 @@ Course materials, lecture notes, lab notebooks, assignments, and applied project
 
 ---
 
-## Assignments Index (Executed & Verified)
+## Assignments Index
+
+See [assignments/README.md](assignments/README.md) for the full tracker separating **Old (Pre-CMCE)** and **New (CMCE)** assignments.
+
+### Pre-CMCE Assignments (Old — Complete)
 
 | Assignment | Topic Coverage | Notebook | Status |
 |---|---|---|---|
-| **Assignment 01** | Day 1: Tokenization, Stemming, Lemmatization, POS, Chunking, NER | [assignment_01.ipynb](assignments/assignment-01/assignment_01.ipynb) | Complete (12 cells, 0 errors) |
-| **Assignment 02** | Day 2: Disneyland Reviews Preprocessing, WSD, MWE, Morphology | [assignment_02.ipynb](assignments/assignment-02/assignment_02.ipynb) | Complete (8 cells, 0 errors) |
-| **Assignment 03** | Day 3: CFG, CYK, spaCy Dependency Parsing, SRL, Coreference, Discourse | [assignment_03.ipynb](assignments/assignment-03/assignment_03.ipynb) | Complete (9 cells, 0 errors) |
-| **Assignment 04** | Day 4: Statistical Approaches (N-gram, Markov, Entropy, PCFG, SVM, K-Means, Centroid) | [assignment_04.ipynb](assignments/assignment-04/assignment_04.ipynb) | Complete (9 cells, 0 errors) |
-| **Assignment 05** | Day 5: ML & DL for NLP (Naive Bayes, Word2Vec, ANN, RNN, PyTorch LSTM) | [assignment_05.ipynb](assignments/assignment-05/assignment_05.ipynb) | Complete (9 cells, 0 errors) |
+| **Assignment 01** | Day 1: Tokenization, Stemming, Lemmatization, POS, Chunking, NER | [old_assignment_01.ipynb](assignments/old-assignment-01/old_old_assignment_01.ipynb) | Old (Pre-CMCE) — Complete (12 cells, 0 errors) |
+| **Assignment 02** | Day 2: Disneyland Reviews Preprocessing, WSD, MWE, Morphology | [old_assignment_02.ipynb](assignments/old-assignment-02/old_old_assignment_02.ipynb) | Old (Pre-CMCE) — Complete (8 cells, 0 errors) |
+| **Assignment 03** | Day 3: CFG, CYK, spaCy Dependency Parsing, SRL, Coreference, Discourse | [old_assignment_03.ipynb](assignments/old-assignment-03/old_old_assignment_03.ipynb) | Old (Pre-CMCE) — Complete (9 cells, 0 errors) |
+| **Assignment 04** | Day 4: Statistical Approaches (N-gram, Markov, Entropy, PCFG, SVM, K-Means, Centroid) | [old_assignment_04.ipynb](assignments/old-assignment-04/old_old_assignment_04.ipynb) | Old (Pre-CMCE) — Complete (9 cells, 0 errors) |
+| **Assignment 05** | Day 5: ML & DL for NLP (Naive Bayes, Word2Vec, ANN, RNN, PyTorch LSTM) | [old_assignment_05.ipynb](assignments/old-assignment-05/old_old_assignment_05.ipynb) | Old (Pre-CMCE) — Complete (9 cells, 0 errors) |
+
+### CMCE Assignments (New)
+*Pending upcoming CMCE assignment releases.*
 
 ---
 

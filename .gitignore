@@ -35,3 +35,6 @@ disney_processed_sample.csv
 # Notebook outputs (optional - uncomment if you want clean notebooks in git)
 # *.ipynb  # only if using .py percent format
 
+# External Colab notebooks & experiments (keep locally, don't push)
+colab-notebooks/
+
